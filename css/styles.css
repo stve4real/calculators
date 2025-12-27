@@ -1,0 +1,11 @@
+.form-control{
+    background-color: rgba(0, 255, 76, 0.342);
+    border-radius: 2rem;
+    color:black;
+    font-family: Arial, Helvetica, sans-serif;
+}
+label{
+    color:orange;
+    font-size: 1rem;
+    font-family: Arial, Helvetica, sans-serif;
+}
